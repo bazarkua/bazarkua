@@ -1,7 +1,7 @@
 # The horse
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
   <img src="light.svg" width="100%" alt="A galloping horse drawn with colorful text characters">
@@ -21,7 +21,7 @@ Copy the four SVG files into a folder `horse` in your repo and paste this:
 
 ```html
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="horse/still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="horse/still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="horse/still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="horse/dark.svg">
   <img src="horse/light.svg" width="100%" alt="A galloping horse drawn with colorful text characters">
@@ -29,6 +29,8 @@ Copy the four SVG files into a folder `horse` in your repo and paste this:
 ```
 
 GitHub shows the dark or the light version, whichever fits the theme of the reader. People who turned off animations get the still picture.
+
+Keep `prefers-color-scheme:dark` in the first line without a space. With a space, GitHub shows the still picture to everyone who chose a dark theme in their GitHub settings.
 
 ## Make the same horse
 

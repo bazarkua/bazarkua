@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="horse/still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="horse/still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="horse/still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="horse/dark.svg">
   <img src="horse/light.svg" width="100%" alt="A galloping horse drawn with colorful text characters">
